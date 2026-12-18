@@ -10,7 +10,9 @@ checklist:
   - { label: "Co dál: co si z workshopu beru do práce nebo dalších projektů", done: false }
   - { label: "Pohled zvenku: jak by k úkolům přistoupil někdo jiný, co bych na kurzu změnila", done: false }
 links:
-  - label: Domovník, klikací prototyp
+  - label: Domovník, finální verze prototypu
+    url: https://claude.ai/artifact/QMVMUiHCyG37gSEWPRX4H9
+  - label: Domovník, wireframová verze prototypu (černobílá)
     url: https://claude.ai/artifact/1GzonhhRSgmS9FdkojUFM1
 ---
 
