@@ -1,0 +1,17 @@
+---
+/** Open checklist items as dashed empty places, so it is visible what is still missing. */
+interface Props { items: { label: string; done: boolean }[]; note: string }
+const { items, note } = Astro.props;
+const open = items.filter((item) => !item.done);
+---
+{open.length > 0 && (
+  <ul class="gaps">
+    {open.map((item) => <li><span>{item.label}</span><span class="note">{note}</span></li>)}
+  </ul>
+)}
+
+<style>
+  .gaps { grid-column: 1 / -1; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+  li { min-height: 8rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; padding: 1.25rem; border: 1px dashed var(--cobalt); font-size: .98rem; line-height: 1.5; color: var(--fg-body); }
+  .note { font: 400 .8rem/1 var(--font-mono); color: var(--accent); }
+</style>

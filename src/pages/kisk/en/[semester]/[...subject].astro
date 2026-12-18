@@ -1,0 +1,7 @@
+---
+import KiskSemester from '../../../../layouts/KiskSemester.astro';
+import { semesterPaths } from '../../../../lib/kisk';
+
+export const getStaticPaths = () => semesterPaths('en');
+---
+<KiskSemester lang="en" {...Astro.props} />

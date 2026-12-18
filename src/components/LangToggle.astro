@@ -2,14 +2,15 @@
 import { url } from '../lib/url';
 import { kiskPath, type Lang } from '../lib/kisk-i18n';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+// followSaved: redirect a first visit to the last chosen language. Off on pages without a translation.
+interface Props { lang: Lang; followSaved?: boolean }
+const { lang, followSaved = true } = Astro.props;
 const options = [
   { code: 'en', label: 'EN', href: url(kiskPath.en) },
   { code: 'cs', label: 'CZ', href: url(kiskPath.cs) },
 ] as const;
 ---
-<div class="toggle" data-lang-toggle data-lang={lang} data-href-cs={url(kiskPath.cs)} data-href-en={url(kiskPath.en)}>
+<div class="toggle" data-lang-toggle data-lang={lang} data-follow-saved={String(followSaved)} data-href-cs={url(kiskPath.cs)} data-href-en={url(kiskPath.en)}>
   {options.map((o) => (
     <a href={o.href} hreflang={o.code} data-set-lang={o.code} class:list={{ on: o.code === lang }} aria-current={o.code === lang ? 'page' : undefined}>{o.label}</a>
   ))}
@@ -26,7 +27,7 @@ const options = [
     store(() => { saved = localStorage.getItem(KEY); visited = sessionStorage.getItem(KEY) === '1'; });
     store(() => sessionStorage.setItem(KEY, '1'));
     // First visit in this session: follow the last language choice.
-    if (!visited && (saved === 'cs' || saved === 'en') && saved !== current) {
+    if (toggle.dataset.followSaved === 'true' && !visited && (saved === 'cs' || saved === 'en') && saved !== current) {
       window.location.replace(toggle.dataset[saved === 'cs' ? 'hrefCs' : 'hrefEn']!);
     }
     toggle.querySelectorAll<HTMLAnchorElement>('[data-set-lang]').forEach((a) => {

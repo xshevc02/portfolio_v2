@@ -1,0 +1,12 @@
+---
+/** One square per checklist item: filled when done, dashed when still empty. */
+interface Props { items: { done: boolean }[] }
+const { items } = Astro.props;
+---
+<span class="marks" aria-hidden="true">{items.map((item) => <i class:list={{ done: item.done }} />)}</span>
+
+<style>
+  .marks { display: flex; gap: .3rem; }
+  i { width: .7rem; height: .7rem; border: 1px dashed var(--cobalt); }
+  .done { border-style: solid; background: var(--cobalt); }
+</style>

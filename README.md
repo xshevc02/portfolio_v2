@@ -140,6 +140,7 @@ Per-page specials:
   - an optional artefact image (4:3, `--cobalt-pale` matte);
   - an optional assignment links list.
   - While a semester has no subjects, show one dashed placeholder row with "[ doplním ]" / "[ to be written ]".
+- **Semester pages** (client request, replaces the subjects list on the main page): `/kisk/podzim-2026/` and `/kisk/podzim-2026/iskm01/`, with subject navigation on the left and the chosen subject on the right. Open `checklist` items show as dashed empty places.
 - **Year summary** on `.print`, as a placeholder until written.
 - No deadlines are shown on the page (client request).
 

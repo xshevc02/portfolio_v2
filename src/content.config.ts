@@ -45,6 +45,9 @@ const kiskIntro = defineCollection({
   schema: z.object({ lang: z.enum(['cs', 'en']), title: z.string() }),
 });
 
+// Mirrors the checkboxes in the reflections doc; open items render as empty places.
+const checklist = z.array(z.object({ label: z.string(), done: z.boolean() })).default([]);
+
 const kiskSubjects = defineCollection({
   loader: glob({ pattern: '[!_]*.md', base: './src/content/kisk/subjects' }),
   schema: z.object({
@@ -56,7 +59,13 @@ const kiskSubjects = defineCollection({
     artefact: z.string().optional(),
     artefactAlt: z.string().optional(),
     links: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
+    checklist,
   }),
 });
 
-export const collections = { cases, kiskIntro, kiskSubjects };
+const kiskSemesters = defineCollection({
+  loader: glob({ pattern: '[!_]*.md', base: './src/content/kisk/semesters' }),
+  schema: z.object({ lang: z.enum(['cs', 'en']), semester: z.number().int().min(1).max(4), checklist }),
+});
+
+export const collections = { cases, kiskIntro, kiskSubjects, kiskSemesters };
