@@ -8,7 +8,7 @@ checklist:
   - { label: Reflexe, done: true }
   - { label: "Výstup: prototyp aplikace", done: true }
   - { label: "Co dál: co si z workshopu beru do práce nebo dalších projektů", done: true }
-  - { label: "Pohled zvenku: jak by k úkolům přistoupil někdo jiný, co bych na kurzu změnila", done: false }
+  - { label: "Pohled zvenku: jak by k úkolům přistoupil někdo jiný, co bych na kurzu změnila", done: true }
 links:
   - label: Domovník, finální verze prototypu
     url: https://claude.ai/artifact/QMVMUiHCyG37gSEWPRX4H9
@@ -43,3 +43,7 @@ Odnáším si z toho, že první komplikace ještě neznamená, že se něco nep
 **Tým a hledání problému.** V týmu se mi pracovalo moc dobře. Na designu mobilní aplikace jsem předtím zhruba dva roky nepracovala, takže to pro mě byl návrat k něčemu, co jsem trochu odložila. Náročné bylo najít problém, který budeme řešit. Problémů je kolem spousta, ale ne na všechny máme zdroje. Napadlo nás třeba řešit uživatelské rozhraní výdejních boxů. Nebylo ale jasné, jak bychom ho prototypovali a testovali, a vytrhávat ho z kontextu jsme nechtěli.
 
 **Co dál.** Na aplikaci chci dál pracovat v rámci předmětu Art Direction digitálních médií, kde pro ni dokončuji brief a vizuální směr. Obhajoba mě čeká na konci ledna.
+
+**Pohled zvenku.** Jiný tým by se možná na aplikaci díval z pozice člověka, který bydlení hledá. My jsme řešili hlavně scénář toho, kdo inzerát zveřejňuje. Nejvíc času nám zabralo vyplňování inzerátu a profilů: jaké údaje do nich zařadit, jak je formulovat a jak je rozdělit mezi obrazovky. Na hlavní obrazovky, ve kterých se uživatel pohybuje po zveřejnění inzerátu, nám pak zbylo méně času i energie, a to i při testování. Nejvíc je to vidět na úvodní obrazovce. Promysleli jsme aspoň chat a kalendář pro rezervaci prohlídek.
+
+Většina práce by přitom platila i pro druhý scénář. Stránka inzerátu z pohledu toho, kdo si ho prohlíží, chat i rezervace už existují, jen rezervaci by bylo potřeba dotáhnout z pohledu toho, kdo se na prohlídku přihlašuje. Otevřená zůstává otázka, co tomu, kdo bydlení hledá, ukazovat. Původně jsme vycházeli z nápadu na Tinder pro spolubydlení: aplikace stojí hlavně na lidech a parametry bydlení řeší filtry v pozadí. Samotné inzeráty bytů by proto nestačily a bylo by potřeba nějak propojit informace o člověku s informacemi o pokoji.

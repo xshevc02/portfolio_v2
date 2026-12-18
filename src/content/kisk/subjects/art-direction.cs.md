@@ -8,7 +8,7 @@ checklist:
   - { label: Reflexe, done: true }
   - { label: "Výstup: brief a finální volba maskota", done: false }
   - { label: "Co dál: jak budu dál pracovat s vizuální stránkou", done: true }
-  - { label: "Pohled zvenku: jak by k zadání přistoupil někdo jiný, co bych na kurzu změnila", done: false }
+  - { label: "Pohled zvenku: jak by k zadání přistoupil někdo jiný, co bych na kurzu změnila", done: true }
 ---
 
 **Analýza vizuální podoby aplikace.** Úkolem bylo analyzovat současnou vizuální podobu aplikace a odhadnout z ní, s jakým zadáním mohl přijít klient a jakých cílů chtěl dosáhnout. Důležité bylo brát stávající rozhodnutí jako záměrná, místo abych hodnotila, co bych sama změnila.
@@ -36,3 +36,7 @@ Pro finální brief v Art Direction zatím rozhodnutá nejsem. Zpětná vazba t�
 Baví mě, když se předměty můžou takhle propojovat a jeden projekt se rozvíjí z více stran.
 
 **Co dál.** Došlo mi, že vizuální stránka je důležitá, i když ji spousta lidí přehlíží. Právě přes ni se dá s uživatelem budovat vztah, ve kterém s ním produkt jedná jako s člověkem. Chci proto lépe pochopit, jak to funguje.
+
+**Pohled zvenku.** Na zadání briefu se zatím zvenku podívat nedokážu, protože brief ještě dokončuji a zpětnou vazbu na něj dostanu až na obhajobě. K samotnému kurzu: část přednášek pro mě byla méně přínosná, třeba ukázky práce ve Figmě nebo některé části teorie barev. O designu už něco vím, ale místy mi chybí základy, i když ne ty úplně nejzákladnější. Některé věci jsem tedy znala a nebavily mě, jiné jsem neznala a byly pro mě zajímavé.
+
+Napadlo mě, že by u předmětů mohlo být uvedené, jestli počítají s předchozí znalostí designu. Jde ale o volitelný předmět, který si zapisují studenti prvního i druhého ročníku magistra, takže přizpůsobit výuku všem je těžké a jednoduché řešení nevidím. Celkově to nebyl velký problém, spíš se střídaly části, které pro mě byly nové, s částmi, které jsem už znala.
