@@ -13,7 +13,7 @@ links:
     url: /files/kisk/seminarni-prace-dark-patterns-ai.pdf
 ---
 
-**Portfolio a reflexe.** V rámci semináře si vedeme i toto portfolio s reflexemi, což je pro mě nový a užitečný přístup. Na bakaláři jsem nic podobného nedělala. Když si člověk k předmětu nesedne a nezamyslí se, jak probíhal, snadno přehlédne, co mohlo jít jinak a co příště udělat líp. Reflexe navíc dává předmětu logickou tečku: zanalyzuju, co se dělo, co si o tom myslím a jak to můžu využít dál. U mnoha věcí ještě nevím, jak je využiju, ale když přijde vhodná situace, můžou se hodit.
+**Portfolio a reflexe.** V rámci semináře si vedeme i toto portfolio s reflexemi, což je pro mě nový a užitečný přístup. Na bakaláři jsem nic podobného nedělala. Když si člověk k předmětu nesedne a nezamyslí se, jak probíhal, snadno přehlédne, co mohlo jít jinak a co příště udělat líp. Reflexe navíc dělá za předmětem logickou tečku: zanalyzuju, co se dělo, co si o tom myslím a jak to můžu využít dál. U mnoha věcí ještě nevím, jak je využiju, ale když přijde vhodná situace, můžou se hodit.
 
 **Seznámení s vedoucími.** Líbilo se mi, že jsme se mohli seznámit s vyučujícími, kteří vedou diplomové práce v různých profilacích. Na KISK je profilací hodně a už jen poslouchat vyučující může člověka přivést k tématu, které ho zaujme. Skvělá byla i možnost konzultací.
 

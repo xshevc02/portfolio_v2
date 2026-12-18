@@ -57,7 +57,7 @@ export const t = {
     linksLabel: 'Výstupy',
     summaryLabel: 'Shrnutí roku',
     summaryTitle: 'Ohlédnutí za rokem.',
-    summaryEmpty: '[ shrnutí — napíšu na konci roku ]',
+    summaryEmpty: '[ shrnutí napíšu na konci roku ]',
     sem: ['Podzim 2026', 'Jaro 2027', 'Podzim 2027', 'Jaro 2028'],
   },
 } as const;

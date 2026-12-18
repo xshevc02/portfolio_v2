@@ -15,7 +15,7 @@ checklist:
 
 V Česku jsem poprvé zažila úplně jiné knihovny, třeba Moravskou zemskou knihovnu nebo knihovnu v pražské univerzitní čtvrti. Mají atmosféru jako z amerického Pinterestu a ta mě hodně přitahuje. Samotné půjčování knih mi ale moc blízké není. Beletrii si raději kupuju, protože si knihy ráda sbírám a podtrhávám si v nich, a odbornou literaturu dnes hledám spíš na internetu. Nevyhovuje mi ani to, že knihu musím za 30 dní vrátit.
 
-Knihovnu ale ráda využívám jako místo. Když mě během zkouškového už nebaví sedět doma, jezdím se tam učit, sama nebo s kamarádkou. V kavárnách je hluk a člověk si musí něco objednat, v knihovně je klidnější atmosféra a občas tam potkám známé, kteří se tam taky učí. Knihovny se mi tak otevřely z nové stránky, jako takzvané třetí místo.
+Knihovnu ale ráda využívám jako místo. Když mě během zkouškového už nebaví sedět doma, jezdím se tam učit, sama nebo s kamarádkou. V kavárnách je hluk a člověk si musí něco objednat, v knihovně je klidnější atmosféra a občas tam potkám známé, kteří se tam taky učí. Knihovny se mi tak ukázaly z nové stránky, jako takzvané třetí místo.
 
 **Vydávání knih.** Zajímavá pro mě byla i část o tom, jak se knihy vydávají. Dřív jsem jen tu a tam zaslechla, které nakladatelství vydává jaké knihy. V týmovém projektu, ve kterém připravujeme vlastní edici, jsem se ale podívala víc dovnitř, třeba jak to funguje finančně.
 
