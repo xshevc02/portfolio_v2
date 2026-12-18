@@ -6,9 +6,14 @@ code: ISKM01
 title: Informační vědy
 checklist:
   - { label: Reflexe, done: true }
-  - { label: "Výstup: týmový studijní text o kognitivních vědách", done: false }
+  - { label: "Výstup: týmový studijní text o kognitivních vědách", done: true }
   - { label: "Co dál: co příště udělám v týmovém projektu jinak", done: true }
   - { label: "Pohled zvenku: jak by projekt vedl někdo jiný, co bych na kurzu změnila", done: false }
+links:
+  - label: Aplikace kognitivních věd v informačních vědách, týmový studijní text (PDF)
+    url: /files/kisk/aplikace-kognitivnich-ved.pdf
+  - label: Pozornost, pracovní paměť a kognitivní zátěž, můj plakát (PDF)
+    url: /files/kisk/plakat-kognitivni-zatez.pdf
 ---
 
 **Přednášky.** Příjemnou zkušeností a pro mě i objevem bylo sledovat, jak přednášky vede doc. Michal Černý, hlavně jak využívá Mentimeter. Sama jsem si už dřív všimla, že když vyučující položí otázku celé posluchárně, většinou nikdo odpovídat nechce, nebo se ozve jen pár lidí. Přes Mentimeter se zapojí mnohem víc lidí a je zajímavé pak vidět, co si o otázce myslí různí lidé.

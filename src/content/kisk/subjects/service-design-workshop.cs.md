@@ -7,7 +7,7 @@ title: Service design workshop
 checklist:
   - { label: Reflexe, done: true }
   - { label: "Výstup: prototyp aplikace", done: true }
-  - { label: "Co dál: co si z workshopu beru do práce nebo dalších projektů", done: false }
+  - { label: "Co dál: co si z workshopu beru do práce nebo dalších projektů", done: true }
   - { label: "Pohled zvenku: jak by k úkolům přistoupil někdo jiný, co bych na kurzu změnila", done: false }
 links:
   - label: Domovník, finální verze prototypu
@@ -41,3 +41,5 @@ Po prvním pokusu jsem začala ztrácet chuť. Do předmětu jsem šla s nadšen
 Odnáším si z toho, že první komplikace ještě neznamená, že se něco nepovede. Z několika odpovědí jsem si snadno udělala závěr o všech. Než se rozhodnu něco vzdát, stojí za to zkusit to ještě jednou, protože člověk nikdy neví, jak to dopadne.
 
 **Tým a hledání problému.** V týmu se mi pracovalo moc dobře. Na designu mobilní aplikace jsem předtím zhruba dva roky nepracovala, takže to pro mě byl návrat k něčemu, co jsem trochu odložila. Náročné bylo najít problém, který budeme řešit. Problémů je kolem spousta, ale ne na všechny máme zdroje. Napadlo nás třeba řešit uživatelské rozhraní výdejních boxů. Nebylo ale jasné, jak bychom ho prototypovali a testovali, a vytrhávat ho z kontextu jsme nechtěli.
+
+**Co dál.** Na aplikaci chci dál pracovat v rámci předmětu Art Direction digitálních médií, kde pro ni dokončuji brief a vizuální směr. Obhajoba mě čeká na konci ledna.
