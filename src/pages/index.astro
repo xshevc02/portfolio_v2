@@ -4,18 +4,16 @@ import Base from '../layouts/Base.astro';
 import HeroHome from '../components/HeroHome.astro';
 import NumbersRow from '../components/NumbersRow.astro';
 import ProjectRow from '../components/ProjectRow.astro';
-import NdaBlock from '../components/NdaBlock.astro';
 import Gallery from '../components/Gallery.astro';
 import CopyEmail from '../components/CopyEmail.astro';
 import Icon from '../components/Icon.astro';
-import { url, CV_URL, GITHUB_URL } from '../lib/url';
+import { url, CV_URL, GITHUB_URL, LINKEDIN_URL } from '../lib/url';
 
-const cases = (await getCollection('cases')).sort((a, b) => a.data.order - b.data.order);
-const shown = cases.filter((c) => !c.data.nda);
+const cases = (await getCollection('cases', ({ data }) => !data.hidden)).sort((a, b) => a.data.order - b.data.order);
 
 const numbers = [
   { value: '2+ years', text: 'designing scientific software at Thermo Fisher Scientific' },
-  { value: '7+ sessions', text: 'usability tests I planned and ran with Product Owners' },
+  { value: '9+ sessions', text: 'usability tests I planned and ran with Product Owners' },
   { value: '6+ teams', text: 'cross-functional teams I design with, incl. France and the Netherlands' },
 ];
 
@@ -23,9 +21,9 @@ const experience = [
   'Delivered high-fidelity interactive prototypes and UI mockups for complex scientific web applications controlling electron microscopes across 6+ international cross-functional teams, including alignment with teams in France & the Netherlands.',
   'Consulted with Application Specialists and Domain Experts working directly with scientific equipment to translate complex technical inputs and material-testing scenarios into clear user workflows.',
   'Defined user flows, interaction models, and functional concepts for new features, aligning design decisions with product strategy and technical feasibility.',
-  'Planned and conducted 7+ usability testing sessions with POs, converting user pain points into actionable design improvements for the product roadmap.',
+  'Planned and conducted 9+ usability testing sessions with POs, converting user pain points into actionable design improvements for the product roadmap.',
   'Collaborated daily with frontend developers and POs to resolve UI edge cases, streamline developer handoff, ship iterative usability fixes, and provide UX feedback prior to feature implementation.',
-  'Experimented with AI-assisted prototyping connected to existing frontend codebases, enabling faster creation of clickable prototypes based on real product components and patterns.',
+  'Since June 2026, prototype new features with an AI coding agent connected to the product codebase, compare variants in the real UI and hand off the agreed version to frontend.',
 ];
 
 const skills = [
@@ -42,12 +40,12 @@ const life = [
     id: 'travel',
     title: 'Travel',
     tags: [{ icon: 'pin', text: 'Around the world' }],
-    text: 'Some trips stay with me because of the people I shared them with — my sister, close friends, and different companions who made each place feel unique 🌍. Rome, Batumi, Crete, Estonia, Riga, and Budapest all became special in their own way: shared meals, unknown streets, sea views, postcards, tiny tickets, and the joy of discovering something new together ✨.',
+    text: 'Some trips stay with me because of the people I shared them with — my sister, close friends, and different companions who made each place feel unique 🌍. Rome, Batumi, Crete, Estonia, Riga, Vienna, and Budapest all became special in their own way: shared meals, unknown streets, sea views, postcards, tiny tickets, and the joy of discovering something new together ✨.',
     photos: [
       { src: '/images/hobbies/travel-gallery/travel-1.jpg', alt: 'Travel journal collage with postcards from Estonia, Latvia and Riga' },
       { src: '/images/hobbies/travel-gallery/travel-2.jpg', alt: 'Travel journal collage with Budapest photos and museum tickets' },
       { src: '/images/hobbies/travel-gallery/travel-3.jpg', alt: 'Travel journal collage with Rome photos, architecture and food' },
-      { src: '/images/hobbies/travel-gallery/travel-4.jpg', alt: 'Travel journal collage with Greece and seaside memories' },
+      { src: '/images/hobbies/travel-gallery/travel-5.jpg', alt: 'Travel journal collage with Vienna photos, palaces and paintings from the Kunsthistorisches Museum' },
     ],
   },
   {
@@ -73,17 +71,11 @@ const life = [
   </section>
 
   <section id="work" class="work wrap">
-    <div class="section-head auto-grid">
-      <p class="label">Work · newest first</p>
-      <h2 class="head">Four projects I can talk about for an hour, and one I can’t show you.</h2>
+    <div class="section-head">
+      <p class="label">Work</p>
+      <h2 class="head">Selected projects</h2>
     </div>
-    {cases.map((entry) =>
-      entry.data.nda ? (
-        <NdaBlock entry={entry} />
-      ) : (
-        <ProjectRow entry={entry} first={shown.indexOf(entry) === 0} flip={shown.indexOf(entry) % 2 === 1} />
-      )
-    )}
+    {cases.map((entry, i) => <ProjectRow entry={entry} first={i === 0} flip={i % 2 === 1} />)}
   </section>
 
   <section id="about" class="about wrap print">
@@ -145,7 +137,7 @@ const life = [
   </section>
 
   <section id="life" class="life wrap">
-    <div class="section-head auto-grid">
+    <div class="section-head">
       <p class="label">Outside work</p>
       <h2 class="head">Two things I keep coming back to.</h2>
     </div>
@@ -171,6 +163,7 @@ const life = [
     <p class="lead">I’m in Brno, happy to work on site here, hybrid in Prague, or remote across Europe. Tell me what your users are stuck with.</p>
     <div class="links">
       <CopyEmail variant="link" showEmail />
+      <a class="link-line" href={LINKEDIN_URL} target="_blank" rel="noreferrer">LinkedIn <Icon name="out" /></a>
       <a class="link-line" href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub <Icon name="out" /></a>
       <a class="link-line" href={CV_URL} target="_blank" rel="noreferrer">CV <Icon name="out" /></a>
     </div>
@@ -180,7 +173,7 @@ const life = [
 <style>
   .numbers { padding-bottom: clamp(3rem, 7vw, 6rem); }
 
-  .section-head { --min: 20rem; align-items: end; }
+  .section-head { display: flex; flex-direction: column; gap: clamp(1rem, 2vw, 1.5rem); }
   .section-head .label { margin: 0; font-size: .72rem; line-height: 1.5; letter-spacing: .09em; }
   .section-head h2 { margin: 0; max-width: 26ch; font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 

@@ -1,0 +1,179 @@
+---
+order: 2
+title: Domovník
+year: "2026"
+type: Service design · UX/UI
+heroMeta: [Roommate and housing app, Team of four + my own brand · KISK MUNI]
+summary: "Finding a room or a roommate in Brno means scrolling Facebook groups under time pressure and meeting strangers blind. Domovník matches people by everyday habits first, so you know who you’d live with before the viewing."
+myPart: UI wireframes, two of the five usability tests, the redesign of the clickable prototype after testing, and the brand with its mascot.
+lead: A mobile app for finding housing and roommates in university cities. It shows matches by shared habits before anyone meets, and was redesigned after three rounds of feedback.
+home:
+  image: /images/domovnik/home-mockup.png
+  alt: Three phones with the Domovník app, showing the home screen, the seekers list and a seeker profile
+  uncropped: true
+  caption: Home, seekers sorted by match, and a profile with shared habits
+cta: { label: Open the final prototype, url: "https://claude.ai/artifact/QMVMUiHCyG37gSEWPRX4H9", note: The prototype is in Czech. }
+facts:
+  - { label: Courses, value: "ISKM48 Service Design workshop (team project) and ISKM100 Art direction of digital media (my individual brand), KISK, Masaryk University" }
+  - { label: My part, value: "Forming the team, UI wireframes including the seekers list, moderating two of the five tests, leading the UI changes after testing, brand manual and mascot, building and co-presenting the final presentation" }
+  - { label: Tools, value: "Miro, Figma, clickable prototypes and the final presentation made with Claude" }
+  - { label: Status, value: "Team project submitted, autumn 2026." }
+inShort:
+  - { label: Problem, text: "People looking for a room or a roommate search across Facebook groups, forums and real-estate sites, often under stress, and know nothing about who they would live with." }
+  - { label: Concept, text: "People with a free place create a listing and manage viewings. Both sides describe how they live and who they want to live with, and the app matches them by shared habits." }
+  - { label: My role, text: "I designed UI wireframes, ran two of the five tests, led the UI changes that followed and created the brand. Research, testing and decisions were shared by a team of four." }
+  - { label: Constraints, text: "One semester, small rounds of two, five and two people, and a prototype instead of a live service: we could test clarity, not whether the matches lead to good roommates." }
+  - { label: Methods, text: "5W1H, idea generation, impact/effort matrix, user flows, wireframing, moderated usability testing, design critique, brand associations" }
+  - { label: Outcome, text: "A high-fidelity clickable prototype, a test report with 51 tracked items, and a brand manual with a mascot." }
+next: analyticity
+---
+
+<CaseSection n={1} title="The problem" titleWidth="24ch">
+
+The team started with five topics and chose shared living. We described the problem with 5W1H: people looking for housing or roommates in bigger university cities face uncertainty, too few places and a search scattered across social media, forums, contacts and listings.
+
+<Cells compact min="15rem" items={[
+  { label: 'Who', text: 'People looking for a room or a roommate, and people offering one.' },
+  { label: 'What', text: 'Nobody knows the habits and lifestyle of a future roommate. Posts from people looking for a place tend to be ignored.' },
+  { label: 'When', text: 'Moving for school or work, or something hard: a rent increase, a lease ending, a breakup.' },
+  { label: 'How today', text: 'Facebook, the university forum, private groups, friends of friends and real-estate sites.' },
+]} />
+
+<p class="emph">How might we help people who seek or offer housing find their way around the options, and feel more certain while searching?</p>
+
+  <FigureGrid slot="after" min="24rem">
+    <Figure variant="white" src="/images/domovnik/5w1h.png" alt="5W1H canvas in Czech with sticky notes under who, what, when, where, why and how, and the problem written in one sentence" label="5W1H" caption="What we know and what we only assume, then the problem in one sentence." />
+  </FigureGrid>
+</CaseSection>
+
+<CaseSection n={2} title="The concept">
+
+We wrote ideas on paper, sorted them by impact and effort, and kept the ones that lower uncertainty: personal preferences, matching from both sides, a viewing calendar and saved replies. User flows in Miro then covered two scenarios, “I need a place to live” and “I need someone to live with”. The prototype follows the second one.
+
+<Flow steps={[
+  { label: 'First', title: 'Create a listing' },
+  { label: 'Then', title: 'Say how you live and with whom' },
+  { label: 'The app', title: 'Matches by habits', highlight: true },
+  { label: 'Finally', title: 'Message & viewing' },
+]} />
+
+  <FigureGrid slot="after" min="20rem">
+    <Figure variant="contain" src="/images/domovnik/sticky-notes.jpg" alt="Handwritten yellow sticky notes with ideas for the housing app on a table" label="Ideas" caption="First ideas on paper, from verified users to a marketplace just for housing." />
+    <Figure variant="contain" src="/images/domovnik/impact-effort.png" alt="Impact and effort matrix in Czech with ideas sorted into quick wins, big bets, fill-ins and time sinks" label="Impact / effort" caption="Preferences and two-sided matching landed among the big bets." />
+  </FigureGrid>
+  <Figure slot="after" variant="white" src="/images/domovnik/user-flows.png" alt="Miro user flows for two scenarios: looking for a place to live and looking for someone to live with" label="User flows" caption="Two scenarios side by side. Orange: I need a place. Green: I need a person." />
+</CaseSection>
+
+<CaseSection n={3} title="Wireframes and first prototype" titleWidth="24ch">
+
+I designed part of the UI wireframes, including the seekers list. We first tried them in class, swapping places with other teams, and two people went through them. The feedback was about basics: people weren’t sure how many photos to add, wanted to hide their exact address, and found the list of seekers confusing as a home page. They liked the breakdown of payments.
+
+We then turned the Figma wireframes into a clickable prototype with Claude and added what was missing: a home screen, “My listings”, contract length, deposit and the option to show only the district. It was still black and white; the visual style came later.
+
+  <Figure slot="after" variant="white" src="/images/domovnik/wireframes.png" alt="Twelve grey wireframes of the app: listing form, about me, my roommate, seekers list, seeker profile, chat and viewing calendar" label="Wireframes" caption="The Figma wireframes: the listing form on top, then profile, seekers, chat and viewings." />
+</CaseSection>
+
+<CaseSection n={4} label="Usability testing" title="What five people struggled with" titleWidth="24ch">
+
+The second round was the main one. In November 2026 the four of us tested the black-and-white prototype with five people who had recently looked for a roommate or a tenant, three in person and two online. I moderated two of the sessions. Everyone was asked to publish a listing while thinking aloud. After that, two people had to contact a possible roommate and open the viewing calendar, and three explored the app freely.
+
+The app was clear enough to complete the tasks, and people liked the idea and the summary at the end of the listing. These problems came up most:
+
+<Cells compact plainLabel min="15rem" items={[
+  { label: '4 of 5', title: 'Counting people', text: '“Capacity”, “free places” and “number of roommates” sounded alike. Is it a maximum? Does it include me?' },
+  { label: '3 of 5', title: 'Describing yourself', text: 'Habit tags left no middle ground, and some sounded like an accusation.' },
+  { label: '3 of 5', title: 'Booking a viewing', text: 'People couldn’t find where to add a slot, or change its date. A date agreed in chat didn’t reach the calendar.' },
+  { label: '3 of 5', title: 'Photo captions', text: 'It wasn’t clear which photo a caption belongs to.' },
+  { label: '2 of 5', title: 'Finding the best match', text: 'The seekers list ignored the profile people had just filled in. The best matches weren’t on top.' },
+  { label: '2 of 5', title: 'Preset messages', text: 'They didn’t answer the question asked, and were sent at once on tap.' },
+]} />
+
+<Quote>“It has ‘cooks every day’ or, at the other end, ‘orders food’, and nothing in between.”</Quote>
+
+<div class="caption">Test participant, translated from Czech</div>
+
+</CaseSection>
+
+<CaseSection n={5} label="Changes after testing" title="We fixed what confused two or more people." titleWidth="24ch">
+
+The team’s rule was simple: if a problem hurt clarity and at least two people hit it, it gets fixed. A third round, a design critique with two people, added smaller notes, such as missing icons and unclear house rules. I led the UI changes in the prototype, working with Claude, and applied the new brand at the same time. That is why the screens change in both structure and colour.
+
+  <div slot="after" class="stack" style="--gap: clamp(2rem, 4vw, 3.5rem)">
+    <Change title="Creating a listing" found="Seven long steps. “Flat capacity” left people guessing whom to count." now="Twelve short steps with a progress bar. The field asks for the number of beds in the flat, “in total, including new ones”. Seekers see only the district until a viewing is confirmed.">
+      <Figure variant="phone" src="/images/domovnik/before-listing.png" alt="Black-and-white listing form with layout, size, capacity, address, floor and lift on one screen" label="Before" />
+      <Figure variant="phone" src="/images/domovnik/after-listing-flat.png" alt="Redesigned first step of the listing with three fields and a progress bar showing 0 of 12 steps done" label="After · Flat" />
+      <Figure variant="phone" src="/images/domovnik/after-listing-address.png" alt="Redesigned location step with the address and the choice to show only the district" label="After · Location" />
+    </Change>
+    <Change title="Equipment and rules" found="Equipment, pets, smoking and a walk-through room shared one long step called “Other”." now="Equipment has icons that are quicker to scan. Rules are a step of their own, explain what a walk-through room is, and ask who the place is for.">
+      <Figure variant="phone" src="/images/domovnik/before-equipment.png" alt="Black-and-white step called Other, with equipment tiles marked by plus signs and rules below them" label="Before" />
+      <Figure variant="phone" src="/images/domovnik/after-equipment.png" alt="Redesigned equipment step with an icon for each item" label="After · Equipment" />
+      <Figure variant="phone" src="/images/domovnik/after-rules.png" alt="Redesigned rules step: walk-through room, who it is for, pets and smoking" label="After · Rules" />
+    </Change>
+    <Change title="About me" found="One long page of tags, with extra options hidden behind three dots." now="Eleven short steps by topic, with every option visible from the start.">
+      <Figure variant="phone" src="/images/domovnik/before-about.png" alt="Black-and-white About me page with all categories on one long screen" label="Before" />
+      <Figure variant="phone" src="/images/domovnik/after-about.png" alt="Redesigned About me, step 1 of 11, with basic details" label="After · Basics" />
+      <Figure variant="phone" src="/images/domovnik/after-about-food.png" alt="Redesigned About me, step 2 of 11, with ten tags about food and cooking" label="After · Food" />
+    </Change>
+    <Change title="My roommate" found="Everything on one screen, with few options for what bothers people." now="Four steps: who, languages, what bothers me, and possible triggers such as allergies or strong scents.">
+      <Figure variant="phone" src="/images/domovnik/before-roommate.png" alt="Black-and-white My roommate screen with gender, number, age, status and dislikes together" label="Before" />
+      <Figure variant="phone" src="/images/domovnik/after-roommate-dislikes.png" alt="Redesigned My roommate, step 3 of 4, with habits that bother the user" label="After · What bothers me" />
+      <Figure variant="phone" src="/images/domovnik/after-roommate-triggers.png" alt="Redesigned My roommate, step 4 of 4, with allergies, smoke, dust and strong scents" label="After · Triggers" />
+    </Change>
+    <Change title="Seekers list" found="The order had nothing to do with the profile. The person with the most in common came third." now="The list is filtered by the profile and sorted by match. Shared habits come first in each card, and Seekers has its own place in the bottom bar.">
+      <Figure variant="phone" src="/images/domovnik/before-seekers.png" alt="Black-and-white seekers list where the first person shares three habits" label="Before" />
+      <Figure variant="phone" src="/images/domovnik/after-seekers.png" alt="Redesigned seekers list with the profile filter on and the person with ten shared habits first" label="After" />
+    </Change>
+    <Change title="Start and finish" found="A plain heading to begin with, and four buttons competing for attention at the end." now="Domovník welcomes people and celebrates a published listing. The finish has one clear next step, plus a way to share the listing.">
+      <Figure variant="phone" src="/images/domovnik/before-start.png" alt="Black-and-white start screen with a heading and a create listing button" label="Before · Start" />
+      <Figure variant="phone" src="/images/domovnik/after-start.png" alt="Redesigned start screen with the mascot waving and holding a key" label="After · Start" />
+      <Figure variant="phone" src="/images/domovnik/before-published.png" alt="Black-and-white confirmation screen with four buttons" label="Before · Published" />
+      <Figure variant="phone" src="/images/domovnik/after-published.png" alt="Redesigned confirmation with the cheering mascot, a share button and one main action" label="After · Published" />
+    </Change>
+  </div>
+</CaseSection>
+
+<CaseSection n={6} label="Final prototype" title="The whole path, from a listing to a viewing.">
+
+We also fixed the “Write a message” button and saving a draft. Preset replies now go into the message field, so people can edit them before sending, and viewing slots can be edited in the calendar.
+
+  <FigureGrid slot="after" panel min="11rem" gap="clamp(1rem, 2vw, 1.5rem)">
+    <Figure variant="phone" src="/images/domovnik/app-home.png" alt="Domovník home screen with the next viewing, listings, calendar, notifications and best matches" label="Home" caption="The next viewing, what needs attention, and the best matches." />
+    <Figure variant="phone" src="/images/domovnik/app-seeker-profile.png" alt="Domovník seeker profile with ten shared habits above the rest" label="Seeker profile" caption="The habits you share come first, then the rest." />
+    <Figure variant="phone" src="/images/domovnik/app-chat.png" alt="Domovník chat with two quick replies above the message field" label="Chat" caption="Quick replies are inserted, not sent." />
+    <Figure variant="phone" src="/images/domovnik/app-viewings.png" alt="Domovník viewing calendar with two booked slots and a button to add a free slot" label="Viewings" caption="Booked and free slots in one calendar." />
+  </FigureGrid>
+</CaseSection>
+
+<CaseSection n={7} label="Visual identity · ISKM100" title="Brand and mascot" titleWidth="24ch">
+
+I created the brand on my own for the Art direction course, then applied it to the team’s app. Domovník is a modern take on the West-Slavic house spirit who keeps the household in order and looks after its people. The word also means a building caretaker. In the app he helps people find a home and someone good to share it with.
+
+<RuleList items={[
+  { lead: 'Mascot', text: 'A roof instead of a hat, with a chimney and a window, so he reads as housing and not as a garden gnome. He holds a key.' },
+  { lead: 'Where he appears', text: 'Welcome, empty states, success, errors and loading, each with its own pose. In lists, chat and forms, content leads.' },
+  { lead: 'Associations', text: 'Wanted: finding a home, trust, care, a helping hand, clarity, safety. Avoided: distrust, chaos, uncertainty, fraud.' },
+  { lead: 'Team decision', text: 'I also considered a pair of slightly older friends instead of the grandfather. The team felt he worked better, so he stayed. Together we also agreed on softer colours and buttons for the app.' },
+]} />
+
+<Cells compact plainLabel min="11rem" items={[
+  { label: '#FF781F', title: 'Orange', text: 'One main action, and the roof.' },
+  { label: '#600F06', title: 'Brown', text: 'Identity and headings.' },
+  { label: '#FFD9BF', title: 'Peach', text: 'Tags and selection.' },
+  { label: '#FFF7F0', title: 'Light peach', text: 'Behind the mascot.' },
+]} />
+
+  <Figure slot="after" src="/images/domovnik/brand-manual.png" alt="Domovník brand manual overview: logo, associations, colours, app screens, mascot poses, tone of voice, typography and icons" label="Brand manual" caption="Overview of the manual: associations, colours, mascot poses, tone of voice and type." />
+</CaseSection>
+
+<CaseSection n={8} label="Still open" title="What we know about and haven’t solved." dashed>
+
+The final version has not been through a usability test yet, so the next step would be another round with new people. The report also keeps these items open:
+
+<RuleList dashed items={[
+  { lead: 'Contract length', text: 'Add “by agreement” for people who don’t want to commit to a number.' },
+  { lead: 'Positive habits', text: 'Let people say what they want in a roommate, not only what bothers them.' },
+  { lead: 'Chores, costs and values', text: 'Cover how a household shares cleaning and money, and what matters to the people in it.' },
+  { lead: 'Viewing reminder', text: 'Ask both sides to confirm the day before.' },
+]} />
+
+</CaseSection>

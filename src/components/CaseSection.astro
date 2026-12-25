@@ -5,7 +5,8 @@
  */
 interface Props {
   n?: number;
-  label: string;
+  /** Leave out when it would only repeat the title. */
+  label?: string;
   /** Headline; may contain <em>. */
   title?: string;
   /** Blue .print section (Outcome, AI-assisted workflow, Product strategy…). */
@@ -26,7 +27,7 @@ const Tag = variant === 'column' ? 'div' : 'section';
 <Tag class:list={['case-section', `v-${variant}`, { print, wrap: variant === 'default' }]}>
   {variant === 'column' ? (
     <div class:list={['column', { dashed }]}>
-      <div class="column-meta label">{n && <span>{n}</span>}<span>{label}</span></div>
+      <div class="column-meta label">{n && <span>{n}</span>}{label && <span>{label}</span>}</div>
       {title && <h2 class="head" set:html={title} />}
       {hasBody && <div class="prose"><slot /></div>}
     </div>
@@ -34,7 +35,7 @@ const Tag = variant === 'column' ? 'div' : 'section';
     <div class:list={['case-cols row', { dashed }]}>
       <div class="side">
         {n && <p class="num">{n}</p>}
-        <p class="label">{label}</p>
+        {label && <p class="label">{label}</p>}
       </div>
       <div class="main">
         {layout === 'split' ? (

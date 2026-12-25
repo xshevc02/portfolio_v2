@@ -12,7 +12,7 @@ const { home } = data;
   <div class="text">
     <p class="num">{data.order}</p>
     <div class="meta label"><span>{data.year}</span><span>{data.type}</span></div>
-    <h3 class="title head">{data.title} <Icon name="out" /></h3>
+    <h3 class="title head">{data.homeTitle ?? data.title} <Icon name="out" /></h3>
     <p class="summary">{data.summary}</p>
     {home.stats && (
       <div class="stats">
@@ -21,7 +21,7 @@ const { home } = data;
         ))}
       </div>
     )}
-    <p class="mono-note part">My part — {data.myPart}</p>
+    <p class="mono-note part">{!data.nda && 'My part — '}{data.myPart}</p>
   </div>
   {home.image && (
     <figure class="media">
@@ -45,7 +45,7 @@ const { home } = data;
     padding-top: clamp(1.5rem, 3vw, 2.5rem);
     border-top: 1px solid var(--line);
   }
-  .row.first { margin-top: clamp(3rem, 6vw, 5rem); border-top-color: var(--rule); }
+  .row.first { margin-top: clamp(2rem, 4vw, 3rem); border-top-color: var(--rule); }
   .row > * { min-width: 0; }
   .flip .media { order: -1; }
   .text { display: flex; flex-direction: column; gap: 1.1rem; }

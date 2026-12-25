@@ -6,10 +6,10 @@ const fact = z.object({ label: z.string(), value: z.string() });
 const cases = defineCollection({
   loader: glob({ pattern: '[!_]*.mdx', base: './src/content/cases' }),
   schema: z.object({
-    order: z.number().int().positive(),       // homepage order, newest first
+    order: z.number().int().positive(),       // homepage order
     title: z.string(),
     heroTitle: z.string().optional(),         // HTML override for the case h1 (e.g. italic "&")
-    homeTitle: z.string().optional(),         // homepage override (NDA block)
+    homeTitle: z.string().optional(),         // homepage override
     year: z.string(),
     type: z.string(),                         // homepage meta row
     heroMeta: z.array(z.string()),            // case meta row, after the number
@@ -17,7 +17,8 @@ const cases = defineCollection({
     myPart: z.string(),                       // homepage "My part —" mono line
     lead: z.string(),                         // case hero lead
     leadNote: z.string().optional(),          // mono note under the lead (NDA)
-    nda: z.boolean().default(false),          // blue NDA treatment on the homepage
+    nda: z.boolean().default(false),          // under NDA: tag in the case hero, no "My part" prefix
+    hidden: z.boolean().default(false),       // kept in the repo, left out of the site
     print: z.boolean().default(false),        // whole case page on the .print surface
     home: z.object({
       image: z.string().optional(),
@@ -33,7 +34,7 @@ const cases = defineCollection({
       caption: z.string(),
       matte: z.boolean().default(false),
     }).optional(),
-    cta: z.object({ label: z.string(), url: z.string() }).optional(),
+    cta: z.object({ label: z.string(), url: z.string(), note: z.string().optional() }).optional(),
     facts: z.array(fact),
     inShort: z.array(z.object({ label: z.string(), text: z.string() })).optional(),
     next: reference('cases'),

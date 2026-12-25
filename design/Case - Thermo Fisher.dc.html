@@ -246,14 +246,14 @@
 
 <footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem clamp(1.25rem, 4vw, 4.5rem); border-top: 1px solid rgba(242,245,255,.16); font: 400 .72rem/1.4 'IBM Plex Mono', monospace; color: rgba(242,245,255,.6);">
   <span>Anna Shevchenko · 2024 — now</span>
-  <a href="mailto:anna.shevchenko.20042015@gmail.com">anna.shevchenko.20042015@gmail.com</a>
+  <a href="mailto:anna.shevchenko.ux@gmail.com">anna.shevchenko.ux@gmail.com</a>
 </footer>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = { copied: false };
   copyEmail = () => {
-    navigator.clipboard?.writeText('anna.shevchenko.20042015@gmail.com');
+    navigator.clipboard?.writeText('anna.shevchenko.ux@gmail.com');
     this.setState({ copied: true });
     clearTimeout(this.t);
     this.t = setTimeout(() => this.setState({ copied: false }), 1800);

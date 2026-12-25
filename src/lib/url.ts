@@ -5,6 +5,7 @@ export function url(path: string): string {
   return base + (path.startsWith('/') ? path : '/' + path);
 }
 
-export const EMAIL = 'anna.shevchenko.20042015@gmail.com';
-export const CV_URL = 'https://docs.google.com/document/d/1WiEn4m7vF1AwVd9WYD8QIVhUFJTEkMI9Howa8WtqWp8/edit?usp=sharing';
+export const EMAIL = 'anna.shevchenko.ux@gmail.com';
+export const CV_URL = 'https://docs.google.com/document/d/1Qetxt09-HREFe4blf9IHgdwA_--hKUO_WwdJIwHgcdM/edit?usp=sharing';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/shevchenko-anna-/';
 export const GITHUB_URL = 'https://github.com/xshevc02';

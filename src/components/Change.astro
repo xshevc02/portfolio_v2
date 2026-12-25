@@ -1,0 +1,24 @@
+---
+import FigureGrid from './FigureGrid.astro';
+
+/** One tested change: what people struggled with and what the design does now, next to before/after phone screens. */
+interface Props { title: string; found: string; now: string }
+const { title, found, now } = Astro.props;
+---
+<article class="change">
+  <div class="text">
+    <h3 class="head">{title}</h3>
+    <p><span class="label">Before</span>{found}</p>
+    <p><span class="label">Now</span>{now}</p>
+  </div>
+  <div class="shots"><FigureGrid panel min="7.5rem" gap="clamp(1rem, 2vw, 1.5rem)"><slot /></FigureGrid></div>
+</article>
+
+<style>
+  .change { display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(1.25rem, 3vw, 2.5rem); padding-top: clamp(1.5rem, 3vw, 2.5rem); border-top: 1px solid var(--line); }
+  .text { flex: 1 1 16rem; min-width: 0; display: flex; flex-direction: column; gap: 1.1rem; }
+  .shots { flex: 3 1 min(100%, 34rem); min-width: 0; }
+  h3 { margin: 0; font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.1; }
+  p { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--fg-body); }
+  .label { display: block; margin-bottom: .3rem; font-size: .72rem; }
+</style>

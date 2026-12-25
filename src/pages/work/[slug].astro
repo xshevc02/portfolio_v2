@@ -17,6 +17,7 @@ import Cells from '../../components/Cells.astro';
 import RuleList from '../../components/RuleList.astro';
 import Gallery from '../../components/Gallery.astro';
 import BeforeAfter from '../../components/BeforeAfter.astro';
+import Change from '../../components/Change.astro';
 import Quote from '../../components/Quote.astro';
 import Tags from '../../components/Tags.astro';
 import References from '../../components/References.astro';
@@ -35,7 +36,7 @@ import Icon from '../../components/Icon.astro';
 import { url } from '../../lib/url';
 
 export async function getStaticPaths() {
-  const cases = await getCollection('cases');
+  const cases = await getCollection('cases', ({ data }) => !data.hidden);
   return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 
@@ -48,7 +49,7 @@ const backToStart = next.data.order < data.order;
 
 const components = {
   CaseSection, Indent, Columns, Figure, FigurePair, FigureGrid, NumberedList, Cells, RuleList, Gallery,
-  BeforeAfter, Quote, Tags, References, Feature, Card, Step, Facts, Stats, Flow, NumbersRow, CollabMap,
+  BeforeAfter, Change, Quote, Tags, References, Feature, Card, Step, Facts, Stats, Flow, NumbersRow, CollabMap,
   Timeline, Compare, TalkCard, Icon,
 };
 ---

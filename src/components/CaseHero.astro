@@ -20,6 +20,7 @@ const meta = [String(data.order), data.year, ...data.heroMeta];
         <p class="lead">{data.lead}</p>
         <div class="btn-row">
           <a class="btn btn--solid" href={data.cta.url} target="_blank" rel="noreferrer">{data.cta.label} <Icon name="out" /></a>
+          {data.cta.note && <span class="cta-note">{data.cta.note}</span>}
         </div>
       </>
     )}
@@ -54,5 +55,6 @@ const meta = [String(data.order), data.year, ...data.heroMeta];
   .has-cta > * { min-width: 0; }
   .has-cta .details { display: block; margin: 0; }
   .has-cta .lead { margin-top: clamp(1.5rem, 3vw, 2.25rem); max-width: 44ch; }
+  .cta-note { align-self: center; font: 400 .8rem/1.5 var(--font-mono); color: var(--fg-soft); }
   .has-cta .btn-row { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
 </style>

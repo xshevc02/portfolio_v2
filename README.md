@@ -145,7 +145,7 @@ Per-page specials:
 - No deadlines are shown on the page (client request).
 
 ## Interactions & behaviour
-- **Copy email** (homepage hero and Thermo Fisher): writes `anna.shevchenko.20042015@gmail.com` to the clipboard, the label changes to "Copied ✓" for 1.8s, then reverts. This needs a tiny inline script, not a framework island.
+- **Copy email** (homepage hero and Thermo Fisher): writes `anna.shevchenko.ux@gmail.com` to the clipboard, the label changes to "Copied ✓" for 1.8s, then reverts. This needs a tiny inline script, not a framework island.
 - **Gallery**: native horizontal scroll with `scroll-snap-type: x mandatory` and a hidden scrollbar. Prev/next buttons call `scrollBy` by two card widths, with smooth scrolling.
 - **LangToggle (KISK)**: build both languages statically, `/kisk/` (cs) and `/kisk/en/`. The toggle is a link, and the last choice is stored in `localStorage['kisk-lang']` for a redirect on first visit. Czech is the default for the school.
 - Links: underline animation on header/footer links. A 1px currentColor line scales from 0 to 1 on hover in 250ms, with origin right → left.
